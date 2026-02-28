@@ -1,0 +1,2 @@
+nombre="perro"
+print(nombre)
